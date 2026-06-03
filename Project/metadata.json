@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseWise",
+  "description": "A modern and professional financial dashboard to track daily spending, manage monthly budgets, and analyze financial habits with smart reports and alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
